@@ -1,0 +1,812 @@
+[
+ {
+  "name": "apparel-1",
+  "photos": [
+   "a folded plain off-white heavyweight cotton t-shirt",
+   "a plain sage green hooded sweatshirt laid flat",
+   "a folded light blue oxford men's shirt",
+   "a women's cream linen blouse on a wooden hanger"
+  ],
+  "images": [
+   "2f37ac34-9d79-45ce-8fed-19bbe38cfc0d/apparel-01.jpg",
+   "2347b101-396d-47ac-8e4d-f60998f3f512/apparel-02.jpg",
+   "757700dd-26f6-40bf-8dfe-132ba5308024/apparel-03.jpg",
+   "2f37ac34-9d79-45ce-8fed-19bbe38cfc0d/apparel-04.jpg"
+  ]
+ },
+ {
+  "name": "apparel-2",
+  "photos": [
+   "folded dark indigo straight leg jeans",
+   "folded beige cotton chino trousers",
+   "a folded camel coloured knitted cardigan with buttons",
+   "a cream cable knit wool jumper laid flat"
+  ],
+  "images": [
+   "2347b101-396d-47ac-8e4d-f60998f3f512/apparel-05.jpg",
+   "757700dd-26f6-40bf-8dfe-132ba5308024/apparel-06.jpg",
+   "2f37ac34-9d79-45ce-8fed-19bbe38cfc0d/apparel-07.jpg",
+   "2347b101-396d-47ac-8e4d-f60998f3f512/apparel-08.jpg"
+  ]
+ },
+ {
+  "name": "apparel-3",
+  "photos": [
+   "dark grey work trousers with knee pockets and cargo pocket",
+   "a white double-breasted chef jacket",
+   "three folded pastel baby rompers",
+   "a yellow children's rain jacket"
+  ],
+  "images": [
+   "757700dd-26f6-40bf-8dfe-132ba5308024/apparel-09.jpg",
+   "2f37ac34-9d79-45ce-8fed-19bbe38cfc0d/apparel-10.jpg",
+   "2347b101-396d-47ac-8e4d-f60998f3f512/apparel-11.jpg",
+   "757700dd-26f6-40bf-8dfe-132ba5308024/apparel-12.jpg"
+  ]
+ },
+ {
+  "name": "fabrics-1",
+  "photos": [
+   "stacked rolls of plain poplin fabric in soft colours",
+   "a draped natural linen-look woven fabric",
+   "a roll of soft jersey knit fabric in pastel green",
+   "a folded stack of thick grey sweatshirt fleece fabric"
+  ],
+  "images": [
+   "3195fd65-7baf-4202-8e9d-047f2ff59570/fabrics-01.jpg",
+   "4d3814d8-c584-4763-83be-4a57205107fb/fabrics-02.jpg",
+   "3a1d9b59-3fe8-4e72-842f-bccd8f79f1f7/fabrics-03.jpg",
+   "3195fd65-7baf-4202-8e9d-047f2ff59570/fabrics-04.jpg"
+  ]
+ },
+ {
+  "name": "fabrics-2",
+  "photos": [
+   "a roll of raw dark indigo denim fabric",
+   "folded light blue stretch denim fabric with selvedge",
+   "a roll of orange technical protective fabric",
+   "a rolled heavy blue PVC tarpaulin"
+  ],
+  "images": [
+   "4d3814d8-c584-4763-83be-4a57205107fb/fabrics-05.jpg",
+   "3a1d9b59-3fe8-4e72-842f-bccd8f79f1f7/fabrics-06.jpg",
+   "3195fd65-7baf-4202-8e9d-047f2ff59570/fabrics-07.jpg",
+   "4d3814d8-c584-4763-83be-4a57205107fb/fabrics-08.jpg"
+  ]
+ },
+ {
+  "name": "fabrics-3",
+  "photos": [
+   "cones of natural white cotton yarn",
+   "cones of heathered grey and blue melange yarn",
+   "a fan of metal zippers in different colours",
+   "rolls of blank woven garment labels"
+  ],
+  "images": [
+   "3a1d9b59-3fe8-4e72-842f-bccd8f79f1f7/fabrics-09.jpg",
+   "3195fd65-7baf-4202-8e9d-047f2ff59570/fabrics-10.jpg",
+   "4d3814d8-c584-4763-83be-4a57205107fb/fabrics-11.jpg",
+   "3a1d9b59-3fe8-4e72-842f-bccd8f79f1f7/fabrics-12.jpg"
+  ]
+ },
+ {
+  "name": "home-textiles-1",
+  "photos": [
+   "a stack of folded white and grey terry towels",
+   "a folded white waffle bathrobe with belt",
+   "a neatly made bed with soft beige satin bed linen",
+   "folded white percale fitted sheets stacked"
+  ],
+  "images": [
+   "8d0f0367-c381-4a0e-8537-35cdd19fdd34/home-textiles-01.jpg",
+   "5ae9f520-b57a-4a7a-8c34-73b76fbffb9d/home-textiles-02.jpg",
+   "50aaecf5-cf36-469c-82f5-437097337821/home-textiles-03.jpg",
+   "8d0f0367-c381-4a0e-8537-35cdd19fdd34/home-textiles-04.jpg"
+  ]
+ },
+ {
+  "name": "home-textiles-2",
+  "photos": [
+   "a folded mustard cotton throw blanket with fringes",
+   "a folded grey herringbone wool blanket",
+   "draped dark green blackout curtain fabric by a window",
+   "white sheer curtains in daylight"
+  ],
+  "images": [
+   "5ae9f520-b57a-4a7a-8c34-73b76fbffb9d/home-textiles-05.jpg",
+   "50aaecf5-cf36-469c-82f5-437097337821/home-textiles-06.jpg",
+   "8d0f0367-c381-4a0e-8537-35cdd19fdd34/home-textiles-07.jpg",
+   "5ae9f520-b57a-4a7a-8c34-73b76fbffb9d/home-textiles-08.jpg"
+  ]
+ },
+ {
+  "name": "home-textiles-3",
+  "photos": [
+   "a flat woven Turkish kilim rug with geometric pattern in red and blue",
+   "a modern abstract grey and beige short pile rug",
+   "crisp white hotel bed with satin stripe linen",
+   "a white damask tablecloth on a restaurant table"
+  ],
+  "images": [
+   "50aaecf5-cf36-469c-82f5-437097337821/home-textiles-09.jpg",
+   "8d0f0367-c381-4a0e-8537-35cdd19fdd34/home-textiles-10.jpg",
+   "5ae9f520-b57a-4a7a-8c34-73b76fbffb9d/home-textiles-11.jpg",
+   "50aaecf5-cf36-469c-82f5-437097337821/home-textiles-12.jpg"
+  ]
+ },
+ {
+  "name": "footwear-leather-1",
+  "photos": [
+   "a pair of tan leather ballet flats",
+   "a pair of black leather ankle boots with block heel",
+   "a pair of polished dark brown leather oxford shoes",
+   "a pair of plain white minimalist leather trainers without logo"
+  ],
+  "images": [
+   "eb005bfa-2ea1-47f4-8348-b960c67b99ec/footwear-leather-01.jpg",
+   "344bc151-872c-4ddd-82a1-24681983e938/footwear-leather-02.jpg",
+   "18d1c4f0-8c93-4587-81ac-2ca99d203693/footwear-leather-03.jpg",
+   "eb005bfa-2ea1-47f4-8348-b960c67b99ec/footwear-leather-04.jpg"
+  ]
+ },
+ {
+  "name": "footwear-leather-2",
+  "photos": [
+   "a pair of black S3 safety work shoes",
+   "a pair of grey and lime light safety trainers without logo",
+   "an olive green canvas backpack with leather straps",
+   "a cognac brown leather tote bag"
+  ],
+  "images": [
+   "344bc151-872c-4ddd-82a1-24681983e938/footwear-leather-05.jpg",
+   "18d1c4f0-8c93-4587-81ac-2ca99d203693/footwear-leather-06.jpg",
+   "eb005bfa-2ea1-47f4-8348-b960c67b99ec/footwear-leather-07.jpg",
+   "344bc151-872c-4ddd-82a1-24681983e938/footwear-leather-08.jpg"
+  ]
+ },
+ {
+  "name": "footwear-leather-3",
+  "photos": [
+   "a rolled brown leather belt with brass buckle",
+   "a slim black leather wallet with card slots",
+   "rolled hides of cognac nappa leather",
+   "a fluffy natural white sheepskin"
+  ],
+  "images": [
+   "18d1c4f0-8c93-4587-81ac-2ca99d203693/footwear-leather-09.jpg",
+   "eb005bfa-2ea1-47f4-8348-b960c67b99ec/footwear-leather-10.jpg",
+   "344bc151-872c-4ddd-82a1-24681983e938/footwear-leather-11.jpg",
+   "18d1c4f0-8c93-4587-81ac-2ca99d203693/footwear-leather-12.jpg"
+  ]
+ },
+ {
+  "name": "jewellery-accessories-1",
+  "photos": [
+   "a fine gold chain necklace on light stone",
+   "a pair of small gold hoop earrings",
+   "a polished blank silver signet ring",
+   "silver filigree earrings with turquoise stones"
+  ],
+  "images": [
+   "c4707aad-5a29-418d-8ed7-35ce8ca0083d/jewellery-accessories-01.jpg",
+   "b39fceff-6348-41aa-8d1a-57f00b8d3d08/jewellery-accessories-02.jpg",
+   "b2d994eb-7591-4926-8f16-dce09da53d8d/jewellery-accessories-03.jpg",
+   "c4707aad-5a29-418d-8ed7-35ce8ca0083d/jewellery-accessories-04.jpg"
+  ]
+ },
+ {
+  "name": "jewellery-accessories-2",
+  "photos": [
+   "layered gold-tone necklaces with small pendants",
+   "colourful glass bead bracelets in a row",
+   "a minimalist wristwatch with blank white dial and brown leather strap",
+   "a small rose gold ladies watch with mesh band and blank dial"
+  ],
+  "images": [
+   "b39fceff-6348-41aa-8d1a-57f00b8d3d08/jewellery-accessories-05.jpg",
+   "b2d994eb-7591-4926-8f16-dce09da53d8d/jewellery-accessories-06.jpg",
+   "c4707aad-5a29-418d-8ed7-35ce8ca0083d/jewellery-accessories-07.jpg",
+   "b39fceff-6348-41aa-8d1a-57f00b8d3d08/jewellery-accessories-08.jpg"
+  ]
+ },
+ {
+  "name": "jewellery-accessories-3",
+  "photos": [
+   "tortoiseshell acetate sunglasses",
+   "metal frame aviator sunglasses with gradient lenses",
+   "a square silk scarf with floral pattern in teal and coral",
+   "a folded striped cotton peshtemal with tassels"
+  ],
+  "images": [
+   "b2d994eb-7591-4926-8f16-dce09da53d8d/jewellery-accessories-09.jpg",
+   "c4707aad-5a29-418d-8ed7-35ce8ca0083d/jewellery-accessories-10.jpg",
+   "b39fceff-6348-41aa-8d1a-57f00b8d3d08/jewellery-accessories-11.jpg",
+   "b2d994eb-7591-4926-8f16-dce09da53d8d/jewellery-accessories-12.jpg"
+  ]
+ },
+ {
+  "name": "furniture-1",
+  "photos": [
+   "a modern three-seater sofa in light grey fabric",
+   "a rounded lounge armchair in olive green velvet",
+   "a box spring bed with upholstered beige headboard",
+   "a white and oak sliding door wardrobe with mirror"
+  ],
+  "images": [
+   "05dbf016-5d89-48d8-82d5-1bf91292c606/furniture-01.jpg",
+   "67b5e6ea-bbc6-4833-8cdf-a4a183e51303/furniture-02.jpg",
+   "3e9219f6-beec-4764-8a95-4eca2af82b96/furniture-03.jpg",
+   "05dbf016-5d89-48d8-82d5-1bf91292c606/furniture-04.jpg"
+  ]
+ },
+ {
+  "name": "furniture-2",
+  "photos": [
+   "a solid oak dining table with rounded edges",
+   "a bentwood bistro chair with cane seat",
+   "an electric standing desk with wooden top and white legs",
+   "a black ergonomic mesh office chair"
+  ],
+  "images": [
+   "67b5e6ea-bbc6-4833-8cdf-a4a183e51303/furniture-05.jpg",
+   "3e9219f6-beec-4764-8a95-4eca2af82b96/furniture-06.jpg",
+   "05dbf016-5d89-48d8-82d5-1bf91292c606/furniture-07.jpg",
+   "67b5e6ea-bbc6-4833-8cdf-a4a183e51303/furniture-08.jpg"
+  ]
+ },
+ {
+  "name": "furniture-3",
+  "photos": [
+   "an upholstered restaurant banquette bench in dark green",
+   "a walnut hotel bedside table with drawer",
+   "a teak garden table with four folding chairs on a terrace",
+   "an anthracite aluminium outdoor lounge set with grey cushions"
+  ],
+  "images": [
+   "3e9219f6-beec-4764-8a95-4eca2af82b96/furniture-09.jpg",
+   "05dbf016-5d89-48d8-82d5-1bf91292c606/furniture-10.jpg",
+   "67b5e6ea-bbc6-4833-8cdf-a4a183e51303/furniture-11.jpg",
+   "3e9219f6-beec-4764-8a95-4eca2af82b96/furniture-12.jpg"
+  ]
+ },
+ {
+  "name": "home-kitchen-1",
+  "photos": [
+   "traditional tulip-shaped Turkish tea glasses with saucers",
+   "two clear stemmed wine glasses",
+   "a white porcelain dinner set with thin gold rim",
+   "a hand-painted Iznik style ceramic bowl in blue and turquoise"
+  ],
+  "images": [
+   "19e2bf2c-8915-4419-8d08-fd79c8045888/home-kitchen-01.jpg",
+   "ca5597a8-4f35-4b8f-88a4-8d8e3a6f9546/home-kitchen-02.jpg",
+   "0ead1607-9a84-4454-8c29-cf1490ce4cd7/home-kitchen-03.jpg",
+   "19e2bf2c-8915-4419-8d08-fd79c8045888/home-kitchen-04.jpg"
+  ]
+ },
+ {
+  "name": "home-kitchen-2",
+  "photos": [
+   "a stainless steel cookware set with glass lids",
+   "a hammered copper Turkish coffee pot with brass handle",
+   "a stack of transparent plastic storage boxes with lids",
+   "food storage containers with green lids"
+  ],
+  "images": [
+   "ca5597a8-4f35-4b8f-88a4-8d8e3a6f9546/home-kitchen-05.jpg",
+   "0ead1607-9a84-4454-8c29-cf1490ce4cd7/home-kitchen-06.jpg",
+   "19e2bf2c-8915-4419-8d08-fd79c8045888/home-kitchen-07.jpg",
+   "ca5597a8-4f35-4b8f-88a4-8d8e3a6f9546/home-kitchen-08.jpg"
+  ]
+ },
+ {
+  "name": "home-kitchen-3",
+  "photos": [
+   "a dome-shaped brushed brass pendant lamp",
+   "a colourful Turkish mosaic glass table lamp glowing",
+   "a matt sand-coloured organic shaped ceramic vase",
+   "a round engraved copper tray with oriental ornament"
+  ],
+  "images": [
+   "0ead1607-9a84-4454-8c29-cf1490ce4cd7/home-kitchen-09.jpg",
+   "19e2bf2c-8915-4419-8d08-fd79c8045888/home-kitchen-10.jpg",
+   "ca5597a8-4f35-4b8f-88a4-8d8e3a6f9546/home-kitchen-11.jpg",
+   "0ead1607-9a84-4454-8c29-cf1490ce4cd7/home-kitchen-12.jpg"
+  ]
+ },
+ {
+  "name": "food-1",
+  "photos": [
+   "a plain clear bag of penne pasta with loose penne beside it",
+   "a heap of split red lentils with a wooden scoop",
+   "a plain unlabelled tin of olive oil with green olives",
+   "a clear unlabelled bottle of sunflower oil with a sunflower"
+  ],
+  "images": [
+   "6c1a8b1d-0fc8-4446-8170-8fc04b53deec/food-01.jpg",
+   "f8988695-54b7-4de5-8836-cea576fdcfcb/food-02.jpg",
+   "e5509107-ed19-4b81-8375-26969b6863fe/food-03.jpg",
+   "6c1a8b1d-0fc8-4446-8170-8fc04b53deec/food-04.jpg"
+  ]
+ },
+ {
+  "name": "food-2",
+  "photos": [
+   "assorted Turkish delight cubes with pistachio and rose dusted in sugar",
+   "a tray of golden pistachio baklava",
+   "an open plain tin of tomato paste with fresh tomatoes",
+   "a glass jar of roasted red peppers"
+  ],
+  "images": [
+   "f8988695-54b7-4de5-8836-cea576fdcfcb/food-05.jpg",
+   "e5509107-ed19-4b81-8375-26969b6863fe/food-06.jpg",
+   "6c1a8b1d-0fc8-4446-8170-8fc04b53deec/food-07.jpg",
+   "f8988695-54b7-4de5-8836-cea576fdcfcb/food-08.jpg"
+  ]
+ },
+ {
+  "name": "food-3",
+  "photos": [
+   "a bowl of dark red ground sumac spice",
+   "loose black tea leaves with a glass of Turkish tea",
+   "golden baked rolled cheese borek pastries",
+   "frozen whole strawberries with frost crystals"
+  ],
+  "images": [
+   "e5509107-ed19-4b81-8375-26969b6863fe/food-09.jpg",
+   "6c1a8b1d-0fc8-4446-8170-8fc04b53deec/food-10.jpg",
+   "f8988695-54b7-4de5-8836-cea576fdcfcb/food-11.jpg",
+   "e5509107-ed19-4b81-8375-26969b6863fe/food-12.jpg"
+  ]
+ },
+ {
+  "name": "agriculture-1",
+  "photos": [
+   "a heap of raw shelled hazelnuts with brown skin",
+   "chopped roasted hazelnut pieces in a bowl",
+   "open shell pistachios in a bowl",
+   "light walnut halves on a plate"
+  ],
+  "images": [
+   "f4eefc3d-69b0-4f61-873c-d981cef16db0/agriculture-01.jpg",
+   "f9081b55-9c6d-43b9-8d36-fe85274fba85/agriculture-02.jpg",
+   "c8ec7639-906c-40af-8136-ed9a49b4a9ce/agriculture-03.jpg",
+   "f4eefc3d-69b0-4f61-873c-d981cef16db0/agriculture-04.jpg"
+  ]
+ },
+ {
+  "name": "agriculture-2",
+  "photos": [
+   "a bowl of plump orange dried apricots",
+   "golden brown sultana raisins heap",
+   "fresh yellow lemons with leaves in a wooden crate",
+   "fresh red pomegranates, one cut open"
+  ],
+  "images": [
+   "f9081b55-9c6d-43b9-8d36-fe85274fba85/agriculture-05.jpg",
+   "c8ec7639-906c-40af-8136-ed9a49b4a9ce/agriculture-06.jpg",
+   "f4eefc3d-69b0-4f61-873c-d981cef16db0/agriculture-07.jpg",
+   "f9081b55-9c6d-43b9-8d36-fe85274fba85/agriculture-08.jpg"
+  ]
+ },
+ {
+  "name": "agriculture-3",
+  "photos": [
+   "cherry tomatoes on the vine",
+   "red sweet pointed peppers in a crate",
+   "tomato seeds next to a small seedling",
+   "a young potted olive tree"
+  ],
+  "images": [
+   "c8ec7639-906c-40af-8136-ed9a49b4a9ce/agriculture-09.jpg",
+   "f4eefc3d-69b0-4f61-873c-d981cef16db0/agriculture-10.jpg",
+   "f9081b55-9c6d-43b9-8d36-fe85274fba85/agriculture-11.jpg",
+   "c8ec7639-906c-40af-8136-ed9a49b4a9ce/agriculture-12.jpg"
+  ]
+ },
+ {
+  "name": "cosmetics-1",
+  "photos": [
+   "a plain white pump bottle of body lotion with olive branch",
+   "a glass bottle of rose water with pink roses",
+   "a plain amber shampoo bottle without label",
+   "an open plain white jar of hair mask cream"
+  ],
+  "images": [
+   "2e732153-c319-4ad0-8719-9d2e9d2c35f6/cosmetics-01.jpg",
+   "658ceaaf-9e28-4306-8824-906810043414/cosmetics-02.jpg",
+   "d9df3160-6932-44e4-8036-914f882f0f16/cosmetics-03.jpg",
+   "2e732153-c319-4ad0-8719-9d2e9d2c35f6/cosmetics-04.jpg"
+  ]
+ },
+ {
+  "name": "cosmetics-2",
+  "photos": [
+   "stacked rustic green laurel olive oil soap bars",
+   "a plain white 5 litre canister of liquid soap",
+   "a glass bottle of lemon cologne with fresh lemons",
+   "a glass reed diffuser with sticks on a shelf"
+  ],
+  "images": [
+   "658ceaaf-9e28-4306-8824-906810043414/cosmetics-05.jpg",
+   "d9df3160-6932-44e4-8036-914f882f0f16/cosmetics-06.jpg",
+   "2e732153-c319-4ad0-8719-9d2e9d2c35f6/cosmetics-07.jpg",
+   "658ceaaf-9e28-4306-8824-906810043414/cosmetics-08.jpg"
+  ]
+ },
+ {
+  "name": "cosmetics-3",
+  "photos": [
+   "a stack of plain white baby nappies",
+   "stacked white toilet paper rolls",
+   "a row of blank frosted glass dropper bottles",
+   "a row of blank aluminium hand cream tubes"
+  ],
+  "images": [
+   "d9df3160-6932-44e4-8036-914f882f0f16/cosmetics-09.jpg",
+   "2e732153-c319-4ad0-8719-9d2e9d2c35f6/cosmetics-10.jpg",
+   "658ceaaf-9e28-4306-8824-906810043414/cosmetics-11.jpg",
+   "d9df3160-6932-44e4-8036-914f882f0f16/cosmetics-12.jpg"
+  ]
+ },
+ {
+  "name": "building-1",
+  "photos": [
+   "beige tumbled travertine tiles stacked and laid",
+   "polished white marble slabs with grey veins",
+   "large grey concrete look porcelain floor tiles",
+   "blue and white patterned Turkish wall tiles"
+  ],
+  "images": [
+   "614f3a89-b9cb-4561-84ea-f13a5d2ff587/building-01.jpg",
+   "aa87e49e-c4fd-404e-8fda-a51e88fe8ac0/building-02.jpg",
+   "b2904b0b-bce5-4562-87b1-79c4df964483/building-03.jpg",
+   "614f3a89-b9cb-4561-84ea-f13a5d2ff587/building-04.jpg"
+  ]
+ },
+ {
+  "name": "building-2",
+  "photos": [
+   "a plain paper sack of tile adhesive with a trowel",
+   "a sack of white cement powder open",
+   "stacked stone wool insulation boards",
+   "rolls of dark slate roofing membrane"
+  ],
+  "images": [
+   "aa87e49e-c4fd-404e-8fda-a51e88fe8ac0/building-05.jpg",
+   "b2904b0b-bce5-4562-87b1-79c4df964483/building-06.jpg",
+   "614f3a89-b9cb-4561-84ea-f13a5d2ff587/building-07.jpg",
+   "aa87e49e-c4fd-404e-8fda-a51e88fe8ac0/building-08.jpg"
+  ]
+ },
+ {
+  "name": "building-3",
+  "photos": [
+   "a white PVC tilt and turn window",
+   "an anthracite steel entrance door with wood look panel",
+   "an open plain bucket of white wall paint with roller",
+   "a plain tin of wood glaze with brush on wood boards"
+  ],
+  "images": [
+   "b2904b0b-bce5-4562-87b1-79c4df964483/building-09.jpg",
+   "614f3a89-b9cb-4561-84ea-f13a5d2ff587/building-10.jpg",
+   "aa87e49e-c4fd-404e-8fda-a51e88fe8ac0/building-11.jpg",
+   "b2904b0b-bce5-4562-87b1-79c4df964483/building-12.jpg"
+  ]
+ },
+ {
+  "name": "sanitary-heating-1",
+  "photos": [
+   "a white rimless wall-hung toilet",
+   "a round matt white countertop washbasin",
+   "a modern chrome single lever basin mixer tap",
+   "a matt black kitchen tap with pull-out spray"
+  ],
+  "images": [
+   "8ace2b78-483c-47d3-805d-1cf1d272b1a6/sanitary-heating-01.jpg",
+   "d64cf708-e6bc-48c3-8d82-e77463a972d2/sanitary-heating-02.jpg",
+   "f402b75a-a8dd-4b4c-8c3e-8cde550fb81e/sanitary-heating-03.jpg",
+   "8ace2b78-483c-47d3-805d-1cf1d272b1a6/sanitary-heating-04.jpg"
+  ]
+ },
+ {
+  "name": "sanitary-heating-2",
+  "photos": [
+   "a white panel radiator on a wall",
+   "a matt black towel radiator with towel",
+   "a bundle of green PP-R water pipes",
+   "assorted brass press fittings for pipes"
+  ],
+  "images": [
+   "d64cf708-e6bc-48c3-8d82-e77463a972d2/sanitary-heating-05.jpg",
+   "f402b75a-a8dd-4b4c-8c3e-8cde550fb81e/sanitary-heating-06.jpg",
+   "8ace2b78-483c-47d3-805d-1cf1d272b1a6/sanitary-heating-07.jpg",
+   "d64cf708-e6bc-48c3-8d82-e77463a972d2/sanitary-heating-08.jpg"
+  ]
+ },
+ {
+  "name": "sanitary-heating-3",
+  "photos": [
+   "a blue industrial centrifugal pump with motor",
+   "a red and blue industrial butterfly valve with lever",
+   "a white split air conditioner indoor unit without logo",
+   "a white wall-mounted heat recovery ventilation unit"
+  ],
+  "images": [
+   "f402b75a-a8dd-4b4c-8c3e-8cde550fb81e/sanitary-heating-09.jpg",
+   "8ace2b78-483c-47d3-805d-1cf1d272b1a6/sanitary-heating-10.jpg",
+   "d64cf708-e6bc-48c3-8d82-e77463a972d2/sanitary-heating-11.jpg",
+   "f402b75a-a8dd-4b4c-8c3e-8cde550fb81e/sanitary-heating-12.jpg"
+  ]
+ },
+ {
+  "name": "metals-1",
+  "photos": [
+   "bundles of ribbed steel reinforcing bars",
+   "stacked steel I-beams",
+   "a shiny galvanised steel coil",
+   "stacked brushed stainless steel sheets"
+  ],
+  "images": [
+   "89a0a3d8-9dcf-4fdd-8ce2-f89f08a53e84/metals-01.jpg",
+   "c9a7468b-e6f1-4219-84d8-ad0cdf7d7b3f/metals-02.jpg",
+   "81fe2851-2895-4685-816b-9c264f6a9be2/metals-03.jpg",
+   "89a0a3d8-9dcf-4fdd-8ce2-f89f08a53e84/metals-04.jpg"
+  ]
+ },
+ {
+  "name": "metals-2",
+  "photos": [
+   "stacked square steel tubes",
+   "a bundle of bright precision steel tubes",
+   "aluminium T-slot extrusion profiles",
+   "dark grey coated aluminium facade profiles"
+  ],
+  "images": [
+   "c9a7468b-e6f1-4219-84d8-ad0cdf7d7b3f/metals-05.jpg",
+   "81fe2851-2895-4685-816b-9c264f6a9be2/metals-06.jpg",
+   "89a0a3d8-9dcf-4fdd-8ce2-f89f08a53e84/metals-07.jpg",
+   "c9a7468b-e6f1-4219-84d8-ad0cdf7d7b3f/metals-08.jpg"
+  ]
+ },
+ {
+  "name": "metals-3",
+  "photos": [
+   "galvanised hex bolts in a pile",
+   "black drywall screws scattered",
+   "a raw grey cast iron machine housing part",
+   "forged steel pipe flanges"
+  ],
+  "images": [
+   "81fe2851-2895-4685-816b-9c264f6a9be2/metals-09.jpg",
+   "89a0a3d8-9dcf-4fdd-8ce2-f89f08a53e84/metals-10.jpg",
+   "c9a7468b-e6f1-4219-84d8-ad0cdf7d7b3f/metals-11.jpg",
+   "81fe2851-2895-4685-816b-9c264f6a9be2/metals-12.jpg"
+  ]
+ },
+ {
+  "name": "auto-parts-1",
+  "photos": [
+   "four new aluminium engine pistons with rings",
+   "a new automotive water pump with pulley",
+   "a pair of new ventilated brake discs",
+   "a pair of black car shock absorbers"
+  ],
+  "images": [
+   "c58656a2-eb61-4adb-84e6-7e9bd2870491/auto-parts-01.jpg",
+   "5d5e6201-0984-474c-8c2b-5b05b59be74d/auto-parts-02.jpg",
+   "22cef5d0-ac76-4026-86ff-65fbf0165fd5/auto-parts-03.jpg",
+   "c58656a2-eb61-4adb-84e6-7e9bd2870491/auto-parts-04.jpg"
+  ]
+ },
+ {
+  "name": "auto-parts-2",
+  "photos": [
+   "a modern car headlight unit without brand",
+   "a black car wing mirror",
+   "a new car tyre without lettering",
+   "a grey five-spoke alloy wheel without logo"
+  ],
+  "images": [
+   "5d5e6201-0984-474c-8c2b-5b05b59be74d/auto-parts-05.jpg",
+   "22cef5d0-ac76-4026-86ff-65fbf0165fd5/auto-parts-06.jpg",
+   "c58656a2-eb61-4adb-84e6-7e9bd2870491/auto-parts-07.jpg",
+   "5d5e6201-0984-474c-8c2b-5b05b59be74d/auto-parts-08.jpg"
+  ]
+ },
+ {
+  "name": "auto-parts-3",
+  "photos": [
+   "a black car battery without label",
+   "a new car alternator",
+   "a white curtainsider semi-trailer without lettering",
+   "a hydraulic tail lift on the back of a truck"
+  ],
+  "images": [
+   "22cef5d0-ac76-4026-86ff-65fbf0165fd5/auto-parts-09.jpg",
+   "c58656a2-eb61-4adb-84e6-7e9bd2870491/auto-parts-10.jpg",
+   "5d5e6201-0984-474c-8c2b-5b05b59be74d/auto-parts-11.jpg",
+   "22cef5d0-ac76-4026-86ff-65fbf0165fd5/auto-parts-12.jpg"
+  ]
+ },
+ {
+  "name": "machinery-1",
+  "photos": [
+   "a stainless steel vertical packaging machine",
+   "a pallet stretch wrapping machine",
+   "a stainless steel spiral dough mixer",
+   "a stainless steel stone deck bakery oven"
+  ],
+  "images": [
+   "471dc0f0-007c-46fa-86f1-3f0f697ca3c5/machinery-01.jpg",
+   "74bf4db7-16fc-42f3-8320-713c40b3a272/machinery-02.jpg",
+   "690a858d-30ca-47ce-88e0-5375fd8d2e36/machinery-03.jpg",
+   "471dc0f0-007c-46fa-86f1-3f0f697ca3c5/machinery-04.jpg"
+  ]
+ },
+ {
+  "name": "machinery-2",
+  "photos": [
+   "an automatic industrial fabric cutting table",
+   "an industrial sewing machine on a table without brand",
+   "a large CNC press brake machine",
+   "a fibre laser cutting machine with enclosed cabin"
+  ],
+  "images": [
+   "74bf4db7-16fc-42f3-8320-713c40b3a272/machinery-05.jpg",
+   "690a858d-30ca-47ce-88e0-5375fd8d2e36/machinery-06.jpg",
+   "471dc0f0-007c-46fa-86f1-3f0f697ca3c5/machinery-07.jpg",
+   "74bf4db7-16fc-42f3-8320-713c40b3a272/machinery-08.jpg"
+  ]
+ },
+ {
+  "name": "machinery-3",
+  "photos": [
+   "an orange construction concrete mixer",
+   "a red tractor rotary tiller implement",
+   "an open tool case with sockets and ratchets",
+   "a green cordless looking angle grinder without brand"
+  ],
+  "images": [
+   "690a858d-30ca-47ce-88e0-5375fd8d2e36/machinery-09.jpg",
+   "471dc0f0-007c-46fa-86f1-3f0f697ca3c5/machinery-10.jpg",
+   "74bf4db7-16fc-42f3-8320-713c40b3a272/machinery-11.jpg",
+   "690a858d-30ca-47ce-88e0-5375fd8d2e36/machinery-12.jpg"
+  ]
+ },
+ {
+  "name": "electrical-energy-1",
+  "photos": [
+   "a narrow silver European fridge-freezer with one upper and one lower door, without logo",
+   "a black glass built-in oven without logo",
+   "a Turkish electric double tea kettle in steel and glass",
+   "a black hand blender set with chopper bowl"
+  ],
+  "images": [
+   "a2964535-55c2-449c-83bf-d7b606b09c83/electrical-energy-01.jpg",
+   "be13ec58-89ea-481a-8959-37336b91be76/electrical-energy-02.jpg",
+   "ddd63a5d-6e98-4676-88b3-eb38ff6d1b77/electrical-energy-03.jpg",
+   "a2964535-55c2-449c-83bf-d7b606b09c83/electrical-energy-04.jpg"
+  ]
+ },
+ {
+  "name": "electrical-energy-2",
+  "photos": [
+   "a coil of grey three-core electrical cable",
+   "rolls of black and red solar cable",
+   "a white electrical distribution board with circuit breakers",
+   "a white modern light switch next to a round recessed German Schuko wall socket with two pin holes"
+  ],
+  "images": [
+   "be13ec58-89ea-481a-8959-37336b91be76/electrical-energy-05.jpg",
+   "ddd63a5d-6e98-4676-88b3-eb38ff6d1b77/electrical-energy-06.jpg",
+   "a2964535-55c2-449c-83bf-d7b606b09c83/electrical-energy-07.jpg",
+   "be13ec58-89ea-481a-8959-37336b91be76/electrical-energy-08.jpg"
+  ]
+ },
+ {
+  "name": "electrical-energy-3",
+  "photos": [
+   "a grey oil-filled distribution transformer",
+   "a soundproof diesel generator in a canopy",
+   "a black monocrystalline solar panel",
+   "two solar panels mounted on a balcony railing"
+  ],
+  "images": [
+   "ddd63a5d-6e98-4676-88b3-eb38ff6d1b77/electrical-energy-09.jpg",
+   "a2964535-55c2-449c-83bf-d7b606b09c83/electrical-energy-10.jpg",
+   "be13ec58-89ea-481a-8959-37336b91be76/electrical-energy-11.jpg",
+   "ddd63a5d-6e98-4676-88b3-eb38ff6d1b77/electrical-energy-12.jpg"
+  ]
+ },
+ {
+  "name": "chemicals-packaging-1",
+  "photos": [
+   "a heap of dark grey plastic granules",
+   "natural white plastic pellets in a scoop",
+   "rolls of transparent stretch film",
+   "light green plain compostable carrier bags"
+  ],
+  "images": [
+   "9622a132-415f-4489-8132-47003cdfbf81/chemicals-packaging-01.jpg",
+   "9ce52f32-44b9-47d1-8255-96fa68abaeed/chemicals-packaging-02.jpg",
+   "f2d1a551-b803-48a9-8039-3607885a4599/chemicals-packaging-03.jpg",
+   "9622a132-415f-4489-8132-47003cdfbf81/chemicals-packaging-04.jpg"
+  ]
+ },
+ {
+  "name": "chemicals-packaging-2",
+  "photos": [
+   "stacked plain brown cardboard shipping boxes",
+   "stacked plain white pizza boxes, one open",
+   "empty clear PET bottles with caps",
+   "empty glass jars with gold lids"
+  ],
+  "images": [
+   "9ce52f32-44b9-47d1-8255-96fa68abaeed/chemicals-packaging-05.jpg",
+   "f2d1a551-b803-48a9-8039-3607885a4599/chemicals-packaging-06.jpg",
+   "9622a132-415f-4489-8132-47003cdfbf81/chemicals-packaging-07.jpg",
+   "9ce52f32-44b9-47d1-8255-96fa68abaeed/chemicals-packaging-08.jpg"
+  ]
+ },
+ {
+  "name": "chemicals-packaging-3",
+  "photos": [
+   "a plain green 5 litre cleaning canister",
+   "blue and white dishwasher tablets in a bowl",
+   "white crystalline powder in a laboratory dish",
+   "a mound of fine white powder with metal scoop"
+  ],
+  "images": [
+   "f2d1a551-b803-48a9-8039-3607885a4599/chemicals-packaging-09.jpg",
+   "9622a132-415f-4489-8132-47003cdfbf81/chemicals-packaging-10.jpg",
+   "9ce52f32-44b9-47d1-8255-96fa68abaeed/chemicals-packaging-11.jpg",
+   "f2d1a551-b803-48a9-8039-3607885a4599/chemicals-packaging-12.jpg"
+  ]
+ },
+ {
+  "name": "medical-leisure-1",
+  "photos": [
+   "a height-adjustable medical examination couch in light blue",
+   "a white electric hospital bed",
+   "a plain white box with blue nitrile gloves",
+   "white sterile gauze swabs stacked"
+  ],
+  "images": [
+   "1d26aaa7-98b8-48a8-8eb9-768aab597965/medical-leisure-01.jpg",
+   "e4b25956-ccaf-4eaf-825b-28856ab24fce/medical-leisure-02.jpg",
+   "008deb87-3122-4ec3-81ed-ede1191f55be/medical-leisure-03.jpg",
+   "1d26aaa7-98b8-48a8-8eb9-768aab597965/medical-leisure-04.jpg"
+  ]
+ },
+ {
+  "name": "medical-leisure-2",
+  "photos": [
+   "folded teal surgical scrubs",
+   "a white lab coat on a hanger",
+   "a pair of black hexagonal rubber dumbbells",
+   "a plain white and blue football without logo"
+  ],
+  "images": [
+   "e4b25956-ccaf-4eaf-825b-28856ab24fce/medical-leisure-05.jpg",
+   "008deb87-3122-4ec3-81ed-ede1191f55be/medical-leisure-06.jpg",
+   "1d26aaa7-98b8-48a8-8eb9-768aab597965/medical-leisure-07.jpg",
+   "e4b25956-ccaf-4eaf-825b-28856ab24fce/medical-leisure-08.jpg"
+  ]
+ },
+ {
+  "name": "medical-leisure-3",
+  "photos": [
+   "colourful wooden building blocks in a tower",
+   "a beige soft teddy bear toy",
+   "a green family camping tent in a meadow",
+   "a folding camping chair in olive fabric"
+  ],
+  "images": [
+   "008deb87-3122-4ec3-81ed-ede1191f55be/medical-leisure-09.jpg",
+   "1d26aaa7-98b8-48a8-8eb9-768aab597965/medical-leisure-10.jpg",
+   "e4b25956-ccaf-4eaf-825b-28856ab24fce/medical-leisure-11.jpg",
+   "008deb87-3122-4ec3-81ed-ede1191f55be/medical-leisure-12.jpg"
+  ]
+ }
+]
