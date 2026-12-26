@@ -1,3 +1,3 @@
-# AnatoliaBridge / TurkExport (Dev)
+# AnatoliaBridge (Dev)
 
 Gebaute Testumgebung. Der Quellcode liegt in einem privaten Repo.
